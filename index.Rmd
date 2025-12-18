@@ -1,0 +1,66 @@
+--- 
+title: "DEPOCEN Data Usage Guideline"
+author: "DEPOCEN Data Team"
+date: "`r Sys.Date()`"
+site: bookdown::bookdown_site
+documentclass: book
+bibliography: [book.bib, packages.bib]
+# url: your book url like https://bookdown.org/yihui/bookdown
+# cover-image: path to the social sharing image like images/cover.jpg
+description: |
+  This is a minimal example of using the bookdown package to write a book.
+  The HTML output format for this example is bookdown::bs4_book,
+  set in the _output.yml file.
+biblio-style: apalike
+csl: chicago-fullnote-bibliography.csl
+---
+
+# About {-}
+
+This document is **Data Usage Guideline** for Development and Policies Research Center (DEPOCEN) internal staff's usage. The main purpose of this document is to facilitate data usage at DEPOCEN in academic research and consultancy projects.
+
+## Introduce to DEPOCEN Data {-}
+
+DEPOCEN is an independent private research center. We have two main sources of data: 
+
+1. Primary data from our own surveys in fieldwork projects.
+
+2. Secondary data from administrative office, mainly from General Statistics Office (GSO).
+
+The table below summarizes DEPOCEN's main datasets (updated in Dec 2025, will be monthly updated):
+
+| Dataset               | Source          | Covered | Description                                      |
+|----------------------------|---------------|---------------|--------------------------------------------------|
+| Vietnam Labour Force Survey (LFS) | GSO   | 2010-2023     | Nationally representative household survey data on employment, labor market participation, and wage. |
+| Vietnam Household Panel Survey (VHLSS) | GSO   | 1993-2023     | Nationally representative household survey data covering various socio-economic aspects. |
+| Vietnam Enterprise Census (VEC)         | GSO   | 2000-2023     | Data on enterprises' performance, challenges, and business environment. |
+| Vietnam Access to Resources Household Survey (VARHS)      | GSO | 2008-2016        | Panel survey capture information on various aspects of rural livelihoods in Vietnam. |
+| Economic census    | GSO | 2007-2021   | Census on basic information on enterprises, household business, religion and belief, non-profit and non-governmental organization |
+| Population and Housing Census    | GSO, IPUMS | 1989-2019   | Official population census in Vietnam, collected basic information on demographics and population in the nationwide level |
+| Provincial Economic Indicators    | GSO | -2018   | Macroeconomic indicators in provicial level |
+
+## Usage {-}
+
+To facilitate these datasets' usage, the guideline provides a short description, draft clean version, codebook, some specific notes and frequently asked questions for each dataset.
+
+All materials are prepared with Stata and R (soon) programming languages. The guideline also provides some sample codes in Stata and R for data management and basic analysis.
+
+## License and disclaimer {-}
+When using DEPOCEN data for research and consultancy projects, staff should follow these principles:
+
+1. Properly cite DEPOCEN as the data source in all publications and reports.
+
+2. Ensure data confidentiality and privacy by not disclosing any personally identifiable information (PII) in any publications or reports.
+
+3. Acknowledge DEPOCEN's contribution to the research in any presentations or discussions related to the data.
+
+4. Share any publications or reports resulting from the use of DEPOCEN data with the DEPOCEN Data Team for record-keeping and future reference.
+
+All datasets are considered as DEPOCEN's intellectual property. Unauthorized distribution or sharing of the datasets is strictly prohibited. DEPOCEN reserves the right to take legal action against any individual or organization found to be in violation of these terms.
+
+```{r include=FALSE}
+# automatically create a bib database for R packages
+knitr::write_bib(c(
+  .packages(), 'bookdown', 'knitr', 'rmarkdown'
+), 'packages.bib')
+```

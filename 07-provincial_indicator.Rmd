@@ -1,0 +1,12 @@
+`r if (knitr::is_html_output()) '
+# Provincial Economic Indicator {-}
+'`
+## Description {-}
+
+## Cleaning procedure {-}
+
+## Summary statistics {-}
+
+## Some notes when working with the Provincial Economic Indicator {-}
+
+## FAQs {-}
